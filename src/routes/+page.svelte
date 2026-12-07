@@ -20,6 +20,13 @@
 </svelte:head>
 
 <header class="mb-9">
+	<img
+		src="{resolve('/profile.jpeg')}"
+		alt="Morgan McEntire"
+		width="128"
+		height="128"
+		class="mb-5 h-32 w-32 rounded-full border border-rule object-cover"
+	/>
 	<h1 class="text-4xl leading-tight font-bold tracking-tight sm:text-5xl">Morgan McEntire</h1>
 	<p class="mt-3 text-base text-balance text-muted sm:text-lg">
 		Lead Software Engineer — Distributed Systems, Go, High-Throughput APIs
