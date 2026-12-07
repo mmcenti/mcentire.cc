@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-rule: var(--rule);
+  --color-panel: var(--panel);
+  --color-link: var(--link);
+}
+
+:root {
+  color-scheme: light dark;
+  --paper: #fcfcfd;
+  --ink: #171d28;
+  --muted: #465266;
+  --rule: #d7dde6;
+  --panel: #f1f4f8;
+  --link: #194ba7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #12161e;
+    --ink: #eef1f6;
+    --muted: #b3bfd0;
+    --rule: #343e50;
+    --panel: #1b222f;
+    --link: #a0c1ff;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-paper font-sans leading-relaxed text-ink;
+  }
+
+  a {
+    @apply text-link underline decoration-link/50 underline-offset-4 hover:decoration-link;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-4 outline-link;
+  }
+}
+
+.note :where(h2, h3) {
+  @apply mt-8 mb-2 font-semibold text-ink;
+}
+
+.note h2 {
+  @apply text-xl;
+}
+
+.note :where(p, ul, ol, pre, blockquote) {
+  @apply my-4;
+}
+
+.note ul {
+  @apply list-disc pl-5;
+}
+
+.note ol {
+  @apply list-decimal pl-5;
+}
+
+.note pre {
+  @apply overflow-x-auto rounded-sm border border-rule bg-panel p-4 text-sm;
+}
+
+.note :not(pre) > code {
+  @apply rounded-sm bg-panel px-1 text-sm;
+}
+
+.note blockquote {
+  @apply border-l-2 border-rule pl-4;
+}
