@@ -94,11 +94,21 @@
 
 	<section class="border-t border-rule pt-5" aria-labelledby="products">
 		<h2 id="products" class="mb-3 text-xl font-semibold tracking-tight">Shipped Products</h2>
-		<p class="text-muted">
-			<a class="font-semibold" href="https://uselectern.org">Lectern</a> — Spoken-word audio publishing, FFmpeg
-			loudness normalization, and automated podcast feeds
-			<span class="font-mono text-sm">(Go, Svelte, Fly.io)</span>.
-		</p>
+		<div class="space-y-3 text-muted">
+			<p>
+				<a class="font-semibold" href="https://uselectern.org">Lectern</a> — Spoken-word audio publishing, FFmpeg
+				loudness normalization, and automated podcast feeds
+				<span class="font-mono text-sm">(Go, Svelte, Fly.io)</span>.
+			</p>
+			<p>
+				<a class="font-semibold" href="https://glovebox.mcentire.cc">Glovebox</a> — Private vehicle maintenance
+				tracking <span class="font-mono text-sm">(Go, SQLite, Fly.io)</span>.
+			</p>
+			<p>
+				<a class="font-semibold" href="https://github.com/mmcenti/stash">Stash</a> — An open-source, self-hosted
+				wishlist app for families and small groups <span class="font-mono text-sm">(Go, SvelteKit, SQLite)</span>.
+			</p>
+		</div>
 	</section>
 
 	<!-- <section class="border-t border-rule pt-5" aria-labelledby="writing">
