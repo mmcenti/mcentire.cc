@@ -5,7 +5,7 @@
 </script>
 
 <svelte:head>
-  <title>{data.title} — Morgan McEntire</title>
+  <title>{data.title} | Morgan McEntire</title>
 </svelte:head>
 
 <div class="writing-layout">

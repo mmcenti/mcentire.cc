@@ -1,4 +1,6 @@
 <script>
+	import { resolve } from '$app/paths';
+
 	const resume = 'https://docs.google.com/document/d/1EWNe0iRcdIs6HjnAx1YkVuqYUS6cbqObo0Q8OkKs1P4/edit?tab=t.0';
 	const metrics = [
 		{ value: '34M+', label: 'Daily federated requests' },
@@ -7,9 +9,9 @@
 		{ value: '<60ms', label: 'p50 latency' }
 	];
 	const systems = [
-		{ number: '01', title: 'GraphQL Federation & Subgraph Architecture', text: 'Led multi-team schema governance and contract clarity, helping partner teams adopt a federated platform serving 34M+ daily requests.', tags: ['Architecture', 'Federation', 'Governance'] },
-		{ number: '02', title: 'High-Throughput Runtime & Latency Optimization', text: 'Eliminated reflection and serialization bottlenecks on hot-path Go services, cutting p99 tail latency and ECS compute overhead at 29k peak TPS.', tags: ['Go', 'ECS', 'Tail Latency'] },
-		{ number: '03', title: 'Cross-Org Platform Convergence', text: 'Authored 5 ADRs and a Go adapter SDK to unify 8 downstream domain APIs, aligning engineering organizations around a shared platform.', tags: ['ADRs', 'Go', 'Platform'] }
+		{ number: '01', title: 'Cross-Org Platform Convergence', text: 'Authored 5 ADRs and a Go adapter SDK to unify 8 downstream domain APIs, aligning engineering, product, operations, and support around both the technical platform and how it serves the business.', tags: ['ADRs', 'Go', 'Platform'] },
+		{ number: '02', title: 'GraphQL Federation & Subgraph Architecture', text: 'Led multi-team schema governance and contract clarity, helping partner teams adopt a federated platform serving 34M+ daily requests.', tags: ['Architecture', 'Federation', 'Governance'] },
+		{ number: '03', title: 'High-Throughput Runtime & Latency Optimization', text: 'Eliminated reflection and serialization bottlenecks on hot-path Go services, cutting p99 tail latency and ECS compute overhead at 29k peak TPS.', tags: ['Go', 'ECS', 'Tail Latency'] }
 	];
 	const products = [
 		{ number: '01', name: 'Lectern', url: 'https://uselectern.org', description: 'Spoken-word audio publishing with loudness normalization and automated podcast feeds.', tags: ['Go', 'Svelte', 'FFmpeg', 'Fly.io'] },
@@ -19,7 +21,7 @@
 </script>
 
 <svelte:head>
-	<title>Morgan McEntire — Distributed Systems & Platform Engineering</title>
+	<title>Morgan McEntire | Distributed Systems & Platform Engineering</title>
 	<meta name="description" content="Morgan McEntire is a software engineer in Greenville, SC leading distributed systems, platform architecture, and high-throughput Go services." />
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
@@ -41,22 +43,22 @@
 <main id="main">
 	<section class="hero" id="top" aria-labelledby="hero-title">
 		<div class="hero-main">
-			<p class="eyebrow">Staff-level distributed systems &amp; platform architecture <span>//</span> Greenville, SC</p>
+			<p class="eyebrow">Distributed systems &amp; platform architecture <span>//</span> Greenville, SC</p>
 			<div class="hero-copy">
 				<p class="hero-kicker">Engineering systems that hold up.</p>
 				<h1 id="hero-title">Morgan<br />McEntire<span class="period">.</span></h1>
-				<p class="hero-description">I lead cross-org architecture, platform convergence, and high-throughput Go systems at Capital One—building durable systems that scale cleanly across partner teams.</p>
+				<p class="hero-description">At Capital One, I lead cross-org platform convergence across engineering, product, operations, and support. I build durable architecture and high-throughput Go systems that scale cleanly across partner teams.</p>
 				<div class="hero-actions"><a class="button button-primary" href={resume}>View Resume <span aria-hidden="true">↗</span></a><a class="button button-outline" href="mailto:morgan@mcentire.cc">Get in Touch <span aria-hidden="true">↗</span></a></div>
 			</div>
 			<p class="hero-foot mono">Architecture <span> / </span> Alignment <span> / </span> Delivery</p>
 		</div>
 		<aside class="system-index" aria-label="Core domains">
-			<div class="index-top"><span>Engineering practice</span><span>Index / 01—04</span></div>
-			<div class="index-title"><span class="index-symbol" aria-hidden="true">✳</span><p>Built for<br />what’s next<span class="period">.</span></p></div>
+			<div class="index-top"><span>Engineering practice</span><span>Index / 01–04</span></div>
+			<div class="index-title"><img class="profile-photo" src={resolve('/profile.jpeg')} alt="Morgan McEntire" width="160" height="160" /><p>Built for<br />what’s next<span class="period">.</span></p></div>
 			<ol class="index-list">
-				<li><span>01 //</span> GraphQL federation &amp; subgraph architecture</li>
-				<li><span>02 //</span> High-throughput Go runtime &amp; tail-latency</li>
-				<li><span>03 //</span> Cross-org platform convergence &amp; ADRs</li>
+				<li><span>01 //</span> Cross-org platform convergence &amp; ADRs</li>
+				<li><span>02 //</span> GraphQL federation &amp; subgraph architecture</li>
+				<li><span>03 //</span> High-throughput Go runtime &amp; tail-latency</li>
 				<li><span>04 //</span> End-to-end shipped products</li>
 			</ol>
 			<div class="index-bottom"><span>Systems thinking</span><span>Production tested ↗</span></div>

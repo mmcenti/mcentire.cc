@@ -38,7 +38,7 @@ h1 { font-size:clamp(4rem,7.5vw,8.5rem); line-height:.9; }
 .system-index { border-left:1px solid var(--steel); padding:2.5rem 8% 2rem; display:flex; flex-direction:column; justify-content:space-between; }
 .index-top,.index-bottom,.card-top { display:flex; justify-content:space-between; gap:1rem; text-transform:uppercase; font-size:.62rem; letter-spacing:.08em; color:#c2cbd6; }
 .index-title { margin:4rem 0; font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:clamp(2.5rem,4vw,4.5rem); line-height:1; letter-spacing:-.05em; }
-.index-symbol { display:block; color:var(--steel); font-size:2.5rem; margin-bottom:2rem; }
+.profile-photo { display:block; width:160px; height:160px; max-width:100%; object-fit:cover; border:1px solid var(--steel); margin-bottom:2rem; }
 .index-list { list-style:none; padding:0; margin:0 0 2rem; text-transform:uppercase; font-size:.68rem; line-height:1.7; letter-spacing:.025em; }
 .index-list li { border-top:1px solid var(--steel); padding:1rem 0; display:grid; grid-template-columns:4rem 1fr; gap:.5rem; }.index-list li:last-child { border-bottom:1px solid var(--steel); }.index-list span { color:#bdc6d2; }
 .section { padding:7rem 5%; }.section-heading { display:flex; justify-content:space-between; align-items:end; gap:3rem; margin-bottom:3rem; }.section-label { margin-bottom:1.5rem; color:#b9c5d0; }.section h2 { font-size:clamp(3rem,5.5vw,6rem); }.section-heading h2 span { display:block; }.section-intro { max-width:340px; color:#d2d8df; font-size:.95rem; }
