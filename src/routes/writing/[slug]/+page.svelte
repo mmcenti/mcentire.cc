@@ -8,6 +8,7 @@
   <title>{data.title} — Morgan McEntire</title>
 </svelte:head>
 
+<div class="writing-layout">
 <nav aria-label="Site" class="mb-8 font-mono text-sm">
   <a href={resolve('/')}>Morgan McEntire</a>
 </nav>
@@ -20,3 +21,5 @@
     </div>
   </article>
 </main>
+
+</div>
