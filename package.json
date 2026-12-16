@@ -12,7 +12,6 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "@sveltejs/adapter-static": "^3.0.11",
     "@sveltejs/kit": "^2.70.4",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tailwindcss/vite": "^4.3.5",
@@ -20,5 +19,9 @@
     "svelte": "^5.60.2",
     "tailwindcss": "^4.3.5",
     "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "@sveltejs/adapter-vercel": "^6.3.5",
+    "@vercel/og": "^1.1.0"
   }
 }

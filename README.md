@@ -1,13 +1,12 @@
 # Morgan McEntire — Engineering Site
 
 Install with `npm ci` and start the local development server with `npm run dev`.
-Run `npm run build` to write the static site to `build/`.
+Run `npm run build` to create the Vercel deployment output.
 
 ## Deploy to Vercel
 
 Import the repository with Vercel’s detected SvelteKit framework preset. Keep the
-default build and output settings. The static adapter emits Vercel’s static
-output automatically. No environment variables are required.
+default build and output settings. The Vercel adapter prerenders the site and deploys `/og` as a Node.js function. No environment variables are required.
 
 ## Update content
 
