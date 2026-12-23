@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 40"><path fill="#252b26" d="M2 8h9v4c2-3 5-5 9-5 4 0 7 2 8 5 2-3 6-5 10-5 7 0 10 5 10 12v17H38V20c0-3-1-5-4-5s-5 2-5 6v15H19V20c0-3-1-5-4-5s-4 2-4 6v15H2z"/><path fill="#3A4D3F" d="M48 31h5v5h-5z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 48">
+  <title>Morgan McEntire</title>
+  <circle cx="59" cy="6" r="6" fill="#fa5423"/>
+  <path fill="#1b1c19" d="M0 47 15 16h8l5 11 5-11h7l5 11 5-11h8l14 31H61l-7-16-8 16h-2l-8-16-7 16h-2l-8-16-8 16Z"/>
+</svg>
