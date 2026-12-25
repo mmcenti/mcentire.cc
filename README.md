@@ -10,8 +10,8 @@ default build and output settings. The Vercel adapter prerenders the site and de
 
 ## Update content
 
-- Edit the homepage and profile links in `src/routes/+page.svelte`.
-- Replace `static/resume.pdf` to update the résumé download.
+- Edit the personal homepage in `src/routes/+page.svelte` and the career page in `src/routes/work/+page.svelte`.
+- Edit profile links and project descriptions in `src/lib/site.js`.
 - Add a trusted Markdown file to `src/lib/writing/` with a lowercase,
   hyphen-separated filename and a first line of `# Post title`. The filename
   becomes the slug. The build lists the post on the homepage and writes

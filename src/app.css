@@ -20,9 +20,7 @@ a:hover { color: #bd380c; }
 a:focus-visible { outline: 2px solid #bd380c; outline-offset: 6px; }
 .skip-link { position:absolute; top:-80px; left:1rem; padding:1rem; background:white; }
 .skip-link:focus { top:1rem; }
-.resume, .button { border-radius: 6px; }
-.resume { border: 1px solid; padding: 9px 17px; }
-.resume svg { width: 15px; }
+header a[aria-current] { color: #bd380c; }
 .hero { display: grid; grid-template-columns: 46% 54%; align-items: center; padding: clamp(70px,7vw,114px) 0; }
 .label, figcaption { font: 500 clamp(11px,.9vw,13px)/1.4 "SFMono-Regular", Consolas, "Liberation Mono", monospace; text-transform: uppercase; letter-spacing: .085em; }
 .label { gap: 12px; }
@@ -32,8 +30,10 @@ h1 span { color: var(--orange); }
 .intro { max-width: 22em; font-size: clamp(18px,1.5vw,23px); line-height: 1.48; letter-spacing: -.02em; color: #51514d; }
 strong { font-weight: 600; color: var(--ink); }
 .actions { flex-wrap: wrap; gap: 26px; margin-top: 32px; }
-.button { background: var(--ink); color: white; padding: 15px 22px; gap: 20px; }
-.button:hover { background: #bc380e; color: white; }
+.button { background: var(--ink); color: white; border: 1px solid var(--ink); border-radius: 6px; padding: 14px 21px; gap: 20px; }
+.button:hover { background: #bc380e; border-color: #bc380e; color: white; }
+.button.quiet { background: none; color: inherit; }
+.button.quiet:hover { color: #bd380c; }
 figure { padding-left: 4%; }
 figure > svg { width: 100%; }
 figcaption { padding: 15px 3px 0; color: #5c5d56; font-size: clamp(10px,.83vw,12px); }
@@ -54,6 +54,7 @@ h3 { font-size: clamp(23px,2vw,32px); line-height: 1.2; font-weight: 500; letter
 .about { display: flex; gap: 30px; align-items: center; }
 .about img { border-radius: 6px; width: 29%; }
 footer { padding-block: 38px; font-size: 14px; gap: 20px; flex-wrap: wrap; }
+footer nav { flex-wrap: wrap; gap: 16px 26px; }
 @media (max-width: 1000px) {
 	.wrap { width: 90%; }
 	.hero { grid-template-columns: 47% 53%; }
@@ -65,7 +66,6 @@ footer { padding-block: 38px; font-size: 14px; gap: 20px; flex-wrap: wrap; }
 	header img { width: 42px; }
 	nav { gap: 4vw; }
 	nav a { font-size: 13px; gap: 4px; }
-	.resume { padding: 6px 9px; }
 	.hero, .block { grid-template-columns: 1fr; gap: 48px; padding-block: 52px; }
 	h1 { font-size: min(19vw,112px); margin-block: .3em; }
 	figure { padding: 0; }
@@ -77,11 +77,7 @@ footer { padding-block: 38px; font-size: 14px; gap: 20px; flex-wrap: wrap; }
 	dt { font-size: 13px; }
 	dd { font-size: min(10vw,50px); }
 	.block h2 { margin-top: 15px; }
-	footer span { width: 100%; }
-}
-@media (max-width: 370px) {
-	nav { gap: 10px; }
-	.resume svg { display: none; }
+	footer span, footer a[href^="mailto"] { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }
 .writing-layout { max-width:800px; margin:auto; padding:5rem 2rem; }.writing-layout a { text-decoration:underline; text-underline-offset:4px; }.note :where(h2,h3) { margin:2rem 0 .5rem; }.note h2 { font-size:1.75rem; }.note :where(p,ul,ol,pre,blockquote) { margin:1rem 0; }.note ul { list-style:disc; padding-left:1.25rem; }.note ol { list-style:decimal; padding-left:1.25rem; }.note pre { overflow-x:auto; border:1px solid var(--rule); background:var(--panel); padding:1rem; font-size:.875rem; }.note :not(pre)>code { background:var(--panel); padding:0 .25rem; }.note blockquote { border-left:2px solid var(--rule); padding-left:1rem; }
